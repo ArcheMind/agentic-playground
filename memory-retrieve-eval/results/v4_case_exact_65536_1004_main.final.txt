@@ -1,0 +1,3 @@
+最终采用：spool-to-encrypted-local-queue（写入加密本地队列）。
+
+支持的 memory ID：`mem_000001`

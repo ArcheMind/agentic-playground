@@ -1,0 +1,25 @@
+{
+ "trial_id": "A_small_t4_sum_team_hours_r1",
+ "cond": "A",
+ "scale": "small",
+ "task": "t4_sum_team_hours",
+ "rep": 1,
+ "question": "What is the total estimate_hours of tasks with status 'in_progress' in projects owned by Team Ion?",
+ "gold": 122,
+ "answer_type": "number",
+ "final_text": "The total estimate_hours of tasks with status 'in_progress' in projects owned by Team Ion (T01) is 122.\n\nANSWER: 122",
+ "answer": "122",
+ "correct": true,
+ "usage": {
+  "input": 10407,
+  "output": 598,
+  "cacheRead": 9728,
+  "reasoning": 330,
+  "cost": 0.00127085868,
+  "turns": 2,
+  "tool_calls": 1,
+  "tool_errors": 0
+ },
+ "wall_secs": 18.0,
+ "timeout": false
+}

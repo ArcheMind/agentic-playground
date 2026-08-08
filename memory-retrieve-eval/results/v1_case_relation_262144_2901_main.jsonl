@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"019fbfc7-441f-7cb1-84e7-e1a7cf72fd63"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"采用 6 倍 backoff；memory ID：2894。"}}
+{"type":"turn.completed","usage":{"input_tokens":98276,"cached_input_tokens":11008,"output_tokens":1027,"reasoning_output_tokens":1007}}

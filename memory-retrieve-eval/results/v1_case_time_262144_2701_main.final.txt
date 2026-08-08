@@ -1,0 +1,2 @@
+Project Nyx gateway 的最后一次有效决定是采用区域读穿缓存。  
+Memory ID：`mem_000004`

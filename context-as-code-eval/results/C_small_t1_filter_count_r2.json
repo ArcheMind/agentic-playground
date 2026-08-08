@@ -1,0 +1,26 @@
+{
+ "trial_id": "C_small_t1_filter_count_r2",
+ "cond": "C",
+ "scale": "small",
+ "task": "t1_filter_count",
+ "rep": 2,
+ "question": "How many tasks in Project Vertex have status 'done'?",
+ "gold": 1,
+ "answer_type": "number",
+ "final_text": null,
+ "answer": null,
+ "correct": false,
+ "usage": {
+  "input": 7776,
+  "output": 5,
+  "cacheRead": 64,
+  "reasoning": 0,
+  "cost": 0.000701892,
+  "turns": 1,
+  "tool_calls": 0,
+  "tool_errors": 0,
+  "no_code": 1
+ },
+ "wall_secs": 0.9,
+ "timeout": false
+}

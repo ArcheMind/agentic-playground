@@ -1,0 +1,4 @@
+2026-08-01T23:59:21.760871Z ERROR codex_core_skills::service: failed to install system skills: io error while create system skills subdir: File exists (os error 17)
+2026-08-01T23:59:21.768219Z ERROR codex_models_manager::cache: failed to load models cache: missing field `supports_reasoning_summaries` at line 87 column 5
+2026-08-01T23:59:28.462673Z ERROR codex_models_manager::manager: failed to renew cache TTL: missing field `supports_reasoning_summaries` at line 87 column 5
+2026-08-01T23:59:30.250446Z ERROR codex_models_manager::manager: failed to renew cache TTL: missing field `supports_reasoning_summaries` at line 87 column 5

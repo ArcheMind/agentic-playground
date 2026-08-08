@@ -1,0 +1,2 @@
+Charon-X 的 exporter 应使用 **circuit-breaker replay**，而不是 Charon 的 fallback。  
+Memory ID：`mem_000003`

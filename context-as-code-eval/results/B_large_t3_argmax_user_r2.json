@@ -1,0 +1,25 @@
+{
+ "trial_id": "B_large_t3_argmax_user_r2",
+ "cond": "B",
+ "scale": "large",
+ "task": "t3_argmax_user",
+ "rep": 2,
+ "question": "Which user (give their full name) is assigned the most tasks that are not 'done'?",
+ "gold": "Yuri Fox",
+ "answer_type": "str",
+ "final_text": "ANSWER: Yuri Fox",
+ "answer": "Yuri Fox",
+ "correct": true,
+ "usage": {
+  "input": 5704,
+  "output": 261,
+  "cacheRead": 0,
+  "reasoning": 94,
+  "cost": 0.0005839987999999999,
+  "turns": 3,
+  "tool_calls": 2,
+  "tool_errors": 0
+ },
+ "wall_secs": 5.6,
+ "timeout": false
+}

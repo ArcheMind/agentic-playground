@@ -1,0 +1,2 @@
+Project Nyx gateway 最后一次有效决定：采用区域性 read-through cache。  
+Memory ID：`mem_000004`

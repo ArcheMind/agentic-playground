@@ -1,0 +1,25 @@
+{
+ "trial_id": "B_large_t8_hours_after_r2",
+ "cond": "B",
+ "scale": "large",
+ "task": "t8_hours_after",
+ "rep": 2,
+ "question": "Which project (give its name) has the highest total estimate_hours among tasks created strictly after 2025-11-15?",
+ "gold": "Project Moraine",
+ "answer_type": "str",
+ "final_text": "ANSWER: Project Moraine",
+ "answer": "Project Moraine",
+ "correct": true,
+ "usage": {
+  "input": 2428,
+  "output": 278,
+  "cacheRead": 3328,
+  "reasoning": 54,
+  "cost": 0.00034233247999999997,
+  "turns": 3,
+  "tool_calls": 2,
+  "tool_errors": 0
+ },
+ "wall_secs": 10.7,
+ "timeout": false
+}

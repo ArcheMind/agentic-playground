@@ -1,0 +1,25 @@
+{
+ "trial_id": "A_large_t6_commenters_r2",
+ "cond": "A",
+ "scale": "large",
+ "task": "t6_commenters",
+ "rep": 2,
+ "question": "How many distinct users have commented (events with action 'commented') on tasks belonging to Project Yardarm?",
+ "gold": 27,
+ "answer_type": "number",
+ "final_text": "There are 27 distinct users who have commented on tasks belonging to Project Yardarm.\n\n**Query breakdown:**\n1. Project Yardarm has ID `P01`.\n2. It has 32 tasks (IDs like K0047, K0078, etc.).\n3. From the events dataset, 27 distinct actor IDs performed a `commented` action on those tasks.\n\nANSWER: 27",
+ "answer": "27",
+ "correct": true,
+ "usage": {
+  "input": 2802,
+  "output": 615,
+  "cacheRead": 6144,
+  "reasoning": 199,
+  "cost": 0.00049346304,
+  "turns": 4,
+  "tool_calls": 3,
+  "tool_errors": 0
+ },
+ "wall_secs": 21.6,
+ "timeout": false
+}

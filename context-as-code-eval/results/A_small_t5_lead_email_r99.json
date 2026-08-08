@@ -1,0 +1,25 @@
+{
+ "trial_id": "A_small_t5_lead_email_r99",
+ "cond": "A",
+ "scale": "small",
+ "task": "t5_lead_email",
+ "rep": 99,
+ "question": "What is the email address of the lead of the team that owns Project Umbra?",
+ "gold": "mona.xu@corp.io",
+ "answer_type": "str",
+ "final_text": "ANSWER: mona.xu@corp.io",
+ "answer": "mona.xu@corp.io",
+ "correct": true,
+ "usage": {
+  "input": 10519,
+  "output": 340,
+  "cacheRead": 29696,
+  "reasoning": 141,
+  "cost": 0.00160756316,
+  "turns": 4,
+  "tool_calls": 3,
+  "tool_errors": 0
+ },
+ "wall_secs": 15.0,
+ "timeout": false
+}

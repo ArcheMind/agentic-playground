@@ -1,0 +1,33 @@
+{
+ "trial_id": "B_large_t2_filter_list_r2",
+ "cond": "B",
+ "scale": "large",
+ "task": "t2_filter_list",
+ "rep": 2,
+ "question": "List the IDs of all not-'done' tasks in Project Yardarm tagged 'security'.",
+ "gold": [
+  "K0078",
+  "K0707",
+  "K0730",
+  "K0872",
+  "K0953",
+  "K1033",
+  "K1169"
+ ],
+ "answer_type": "idset",
+ "final_text": "ANSWER: K0078, K0707, K0730, K0872, K0953, K1033, K1169",
+ "answer": "K0078, K0707, K0730, K0872, K0953, K1033, K1169",
+ "correct": true,
+ "usage": {
+  "input": 4556,
+  "output": 368,
+  "cacheRead": 3328,
+  "reasoning": 117,
+  "cost": 0.00055882288,
+  "turns": 4,
+  "tool_calls": 3,
+  "tool_errors": 0
+ },
+ "wall_secs": 13.8,
+ "timeout": false
+}

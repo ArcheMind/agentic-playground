@@ -1,0 +1,1 @@
+2026-08-01T23:59:21.780931Z ERROR codex_models_manager::cache: failed to load models cache: missing field `supports_reasoning_summaries` at line 87 column 5

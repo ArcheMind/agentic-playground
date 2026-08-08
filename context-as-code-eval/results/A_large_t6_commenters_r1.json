@@ -1,0 +1,25 @@
+{
+ "trial_id": "A_large_t6_commenters_r1",
+ "cond": "A",
+ "scale": "large",
+ "task": "t6_commenters",
+ "rep": 1,
+ "question": "How many distinct users have commented (events with action 'commented') on tasks belonging to Project Yardarm?",
+ "gold": 27,
+ "answer_type": "number",
+ "final_text": "ANSWER: 27",
+ "answer": "27",
+ "correct": true,
+ "usage": {
+  "input": 3112,
+  "output": 646,
+  "cacheRead": 5888,
+  "reasoning": 178,
+  "cost": 0.00052355408,
+  "turns": 4,
+  "tool_calls": 3,
+  "tool_errors": 0
+ },
+ "wall_secs": 21.5,
+ "timeout": false
+}

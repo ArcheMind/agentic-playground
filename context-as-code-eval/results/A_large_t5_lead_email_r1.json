@@ -1,0 +1,25 @@
+{
+ "trial_id": "A_large_t5_lead_email_r1",
+ "cond": "A",
+ "scale": "large",
+ "task": "t5_lead_email",
+ "rep": 1,
+ "question": "What is the email address of the lead of the team that owns Project Jasper?",
+ "gold": "mona.hale@corp.io",
+ "answer_type": "str",
+ "final_text": "ANSWER: mona.hale@corp.io",
+ "answer": "mona.hale@corp.io",
+ "correct": true,
+ "usage": {
+  "input": 3333,
+  "output": 550,
+  "cacheRead": 10240,
+  "reasoning": 123,
+  "cost": 0.0006079178,
+  "turns": 6,
+  "tool_calls": 5,
+  "tool_errors": 0
+ },
+ "wall_secs": 30.2,
+ "timeout": false
+}

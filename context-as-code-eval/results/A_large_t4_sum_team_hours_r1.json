@@ -1,0 +1,25 @@
+{
+ "trial_id": "A_large_t4_sum_team_hours_r1",
+ "cond": "A",
+ "scale": "large",
+ "task": "t4_sum_team_hours",
+ "rep": 1,
+ "question": "What is the total estimate_hours of tasks with status 'in_progress' in projects owned by Team Ridge?",
+ "gold": 374,
+ "answer_type": "number",
+ "final_text": "The total estimate_hours of tasks with status 'in_progress' in projects owned by Team Ridge (T01, which owns P07, P12, P19, P30) is 374.\n\nANSWER: 374",
+ "answer": "374",
+ "correct": true,
+ "usage": {
+  "input": 5088,
+  "output": 936,
+  "cacheRead": 9984,
+  "reasoning": 554,
+  "cost": 0.00084014784,
+  "turns": 5,
+  "tool_calls": 4,
+  "tool_errors": 0
+ },
+ "wall_secs": 32.0,
+ "timeout": false
+}

@@ -1,0 +1,25 @@
+{
+ "trial_id": "A_small_t7_blocked_team_r2",
+ "cond": "A",
+ "scale": "small",
+ "task": "t7_blocked_team",
+ "rep": 2,
+ "question": "Which team (give its name) has the most 'review' tasks assigned to its members?",
+ "gold": "Team Ridge",
+ "answer_type": "str",
+ "final_text": "All three \"review\" tasks are assigned to members of **Team Ridge** (T02).\n\n- U007 (Ava Usman) \u2192 Team Ridge\n- U008 (Tara Zink) \u2192 Team Ridge\n- U003 (Dan Wolf) \u2192 Team Ridge\n\nANSWER: Team Ridge",
+ "answer": "Team Ridge",
+ "correct": true,
+ "usage": {
+  "input": 21057,
+  "output": 599,
+  "cacheRead": 9728,
+  "reasoning": 178,
+  "cost": 0.00227001628,
+  "turns": 3,
+  "tool_calls": 2,
+  "tool_errors": 0
+ },
+ "wall_secs": 18.5,
+ "timeout": false
+}

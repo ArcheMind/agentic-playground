@@ -1,0 +1,25 @@
+{
+ "trial_id": "B_large_t4_sum_team_hours_r0",
+ "cond": "B",
+ "scale": "large",
+ "task": "t4_sum_team_hours",
+ "rep": 0,
+ "question": "What is the total estimate_hours of tasks with status 'in_progress' in projects owned by Team Ridge?",
+ "gold": 374,
+ "answer_type": "number",
+ "final_text": "ANSWER: 374",
+ "answer": "374",
+ "correct": true,
+ "usage": {
+  "input": 9611,
+  "output": 613,
+  "cacheRead": 1536,
+  "reasoning": 205,
+  "cost": 0.0010453259599999998,
+  "turns": 5,
+  "tool_calls": 4,
+  "tool_errors": 0
+ },
+ "wall_secs": 9.6,
+ "timeout": false
+}

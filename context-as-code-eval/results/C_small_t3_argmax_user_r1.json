@@ -1,0 +1,25 @@
+{
+ "trial_id": "C_small_t3_argmax_user_r1",
+ "cond": "C",
+ "scale": "small",
+ "task": "t3_argmax_user",
+ "rep": 1,
+ "question": "Which user (give their full name) is assigned the most tasks that are not 'done'?",
+ "gold": "Ava Usman",
+ "answer_type": "str",
+ "final_text": "ANSWER: Ava Usman\n",
+ "answer": "Ava Usman",
+ "correct": true,
+ "usage": {
+  "input": 168,
+  "output": 171,
+  "cacheRead": 7680,
+  "reasoning": 0,
+  "cost": 0.00018414,
+  "turns": 1,
+  "tool_calls": 0,
+  "tool_errors": 0
+ },
+ "wall_secs": 4.4,
+ "timeout": false
+}

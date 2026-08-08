@@ -1,0 +1,28 @@
+{
+ "trial_id": "C_small_t2_filter_list_r2",
+ "cond": "C",
+ "scale": "small",
+ "task": "t2_filter_list",
+ "rep": 2,
+ "question": "List the IDs of all tasks tagged 'urgent' whose status is 'review'.",
+ "gold": [
+  "K0008",
+  "K0015"
+ ],
+ "answer_type": "idset",
+ "final_text": "ANSWER: K0008, K0015\n",
+ "answer": "K0008, K0015",
+ "correct": true,
+ "usage": {
+  "input": 7845,
+  "output": 236,
+  "cacheRead": 0,
+  "reasoning": 0,
+  "cost": 0.00056938182,
+  "turns": 1,
+  "tool_calls": 0,
+  "tool_errors": 0
+ },
+ "wall_secs": 7.8,
+ "timeout": false
+}

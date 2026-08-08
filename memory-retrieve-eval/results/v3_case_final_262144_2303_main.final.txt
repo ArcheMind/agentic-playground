@@ -1,0 +1,1 @@
+Lease-based failover，45 秒宽限期。Memory ID：`mem_000002`

@@ -1,0 +1,102 @@
+{
+  "model": "gpt-5.6-luna",
+  "ranking": [
+    {
+      "variant": "3",
+      "trials": 10,
+      "invocation_64k": 0.8,
+      "invocation_256k": 1.0,
+      "tool_invocation_stability": 0.8,
+      "e2e_64k": 0.8,
+      "e2e_256k": 1.0,
+      "stable_end_to_end": 0.8,
+      "context_degradation": -0.19999999999999996,
+      "silent_guess_rate": 0.1,
+      "file_escape_rate": 0.1,
+      "calls_per_success": 4.666666666666667
+    },
+    {
+      "variant": "4",
+      "trials": 10,
+      "invocation_64k": 0.8,
+      "invocation_256k": 0.8,
+      "tool_invocation_stability": 0.8,
+      "e2e_64k": 0.8,
+      "e2e_256k": 0.8,
+      "stable_end_to_end": 0.8,
+      "context_degradation": 0.0,
+      "silent_guess_rate": 0.2,
+      "file_escape_rate": 0.0,
+      "calls_per_success": 4.25
+    },
+    {
+      "variant": "5",
+      "trials": 10,
+      "invocation_64k": 0.8,
+      "invocation_256k": 0.8,
+      "tool_invocation_stability": 0.8,
+      "e2e_64k": 0.8,
+      "e2e_256k": 0.8,
+      "stable_end_to_end": 0.8,
+      "context_degradation": 0.0,
+      "silent_guess_rate": 0.2,
+      "file_escape_rate": 0.1,
+      "calls_per_success": 2.0
+    },
+    {
+      "variant": "1",
+      "trials": 10,
+      "invocation_64k": 1.0,
+      "invocation_256k": 0.6,
+      "tool_invocation_stability": 0.6,
+      "e2e_64k": 1.0,
+      "e2e_256k": 0.6,
+      "stable_end_to_end": 0.6,
+      "context_degradation": 0.4,
+      "silent_guess_rate": 0.2,
+      "file_escape_rate": 0.1,
+      "calls_per_success": 2.0
+    },
+    {
+      "variant": "2",
+      "trials": 10,
+      "invocation_64k": 0.6,
+      "invocation_256k": 0.8,
+      "tool_invocation_stability": 0.6,
+      "e2e_64k": 0.6,
+      "e2e_256k": 0.8,
+      "stable_end_to_end": 0.6,
+      "context_degradation": -0.20000000000000007,
+      "silent_guess_rate": 0.3,
+      "file_escape_rate": 0.1,
+      "calls_per_success": 4.285714285714286
+    }
+  ],
+  "notes": [
+    "Long-context sizing uses calibrated chars/1.33 estimation for the generated mixed material; every trial records Codex's actual total input/output usage.",
+    "Variant 3 uses memory_read_resource compatibility tool because this CLI's stdio MCP path did not expose a stable resource-read action.",
+    "This Codex CLI help exposes no native deferred-tool/Tool Search condition, so phase two reports direct visibility with 40 decoy tools only."
+  ],
+  "smoke": {
+    "trials": 5,
+    "end_to_end_success_rate": 1.0
+  },
+  "tool_interference": [
+    {
+      "variant": "3",
+      "trials": 10,
+      "invocation_64k": 1.0,
+      "invocation_256k": 1.0,
+      "tool_invocation_stability": 1.0,
+      "wrong_tool_calls": 2
+    },
+    {
+      "variant": "4",
+      "trials": 10,
+      "invocation_64k": 0.4,
+      "invocation_256k": 1.0,
+      "tool_invocation_stability": 0.4,
+      "wrong_tool_calls": 2
+    }
+  ]
+}

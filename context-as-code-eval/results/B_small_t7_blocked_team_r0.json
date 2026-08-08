@@ -1,0 +1,25 @@
+{
+ "trial_id": "B_small_t7_blocked_team_r0",
+ "cond": "B",
+ "scale": "small",
+ "task": "t7_blocked_team",
+ "rep": 0,
+ "question": "Which team (give its name) has the most 'review' tasks assigned to its members?",
+ "gold": "Team Ridge",
+ "answer_type": "str",
+ "final_text": "ANSWER: Team Ridge",
+ "answer": "Team Ridge",
+ "correct": true,
+ "usage": {
+  "input": 9341,
+  "output": 421,
+  "cacheRead": 17152,
+  "reasoning": 199,
+  "cost": 0.0012769369199999998,
+  "turns": 3,
+  "tool_calls": 2,
+  "tool_errors": 0
+ },
+ "wall_secs": 15.0,
+ "timeout": false
+}

@@ -1,0 +1,25 @@
+{
+ "trial_id": "B_small_t6_commenters_r1",
+ "cond": "B",
+ "scale": "small",
+ "task": "t6_commenters",
+ "rep": 1,
+ "question": "How many distinct users have commented (events with action 'commented') on tasks belonging to Project Garnet?",
+ "gold": 3,
+ "answer_type": "number",
+ "final_text": "ANSWER: 3",
+ "answer": "3",
+ "correct": true,
+ "usage": {
+  "input": 18270,
+  "output": 437,
+  "cacheRead": 17152,
+  "reasoning": 134,
+  "cost": 0.0021174787199999996,
+  "turns": 4,
+  "tool_calls": 3,
+  "tool_errors": 0
+ },
+ "wall_secs": 16.3,
+ "timeout": false
+}

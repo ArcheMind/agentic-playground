@@ -1,0 +1,25 @@
+{
+ "trial_id": "B_large_t1_filter_count_r2",
+ "cond": "B",
+ "scale": "large",
+ "task": "t1_filter_count",
+ "rep": 2,
+ "question": "How many tasks in Project Yardarm have status 'done'?",
+ "gold": 10,
+ "answer_type": "number",
+ "final_text": "ANSWER: 10",
+ "answer": "10",
+ "correct": true,
+ "usage": {
+  "input": 4031,
+  "output": 195,
+  "cacheRead": 1536,
+  "reasoning": 52,
+  "cost": 0.00044350516,
+  "turns": 3,
+  "tool_calls": 2,
+  "tool_errors": 0
+ },
+ "wall_secs": 11.7,
+ "timeout": false
+}

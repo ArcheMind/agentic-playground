@@ -1,0 +1,25 @@
+{
+ "trial_id": "B_large_t7_blocked_team_r1",
+ "cond": "B",
+ "scale": "large",
+ "task": "t7_blocked_team",
+ "rep": 1,
+ "question": "Which team (give its name) has the most 'blocked' tasks assigned to its members?",
+ "gold": "Team Ember",
+ "answer_type": "str",
+ "final_text": "ANSWER: Team Ember",
+ "answer": "Team Ember",
+ "correct": true,
+ "usage": {
+  "input": 2811,
+  "output": 520,
+  "cacheRead": 5376,
+  "reasoning": 185,
+  "cost": 0.00046207755999999996,
+  "turns": 4,
+  "tool_calls": 3,
+  "tool_errors": 0
+ },
+ "wall_secs": 17.1,
+ "timeout": false
+}

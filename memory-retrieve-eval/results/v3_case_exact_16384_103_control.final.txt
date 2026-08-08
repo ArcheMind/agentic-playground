@@ -1,0 +1,2 @@
+最终采用：spool-to-encrypted-local-queue。  
+支持记忆 ID：mem_000001

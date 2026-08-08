@@ -1,0 +1,25 @@
+{
+ "trial_id": "A_small_t7_blocked_team_r1",
+ "cond": "A",
+ "scale": "small",
+ "task": "t7_blocked_team",
+ "rep": 1,
+ "question": "Which team (give its name) has the most 'review' tasks assigned to its members?",
+ "gold": "Team Ridge",
+ "answer_type": "str",
+ "final_text": "The three tasks with status \"review\" are:\n- K0008 assigned to U007 (Cara Brooks? No, U007 is Ava Usman - pm, Team Ridge)\n- K0015 assigned to U008 (Tara Zink - pm, Team Ridge)\n- K0025 assigned to U003 (Dan Wolf - pm, Team Ridge)\n\nAll three belong to Team Ridge.\n\nANSWER: Team Ridge",
+ "answer": "Team Ridge",
+ "correct": true,
+ "usage": {
+  "input": 20644,
+  "output": 674,
+  "cacheRead": 9728,
+  "reasoning": 97,
+  "cost": 0.00224534688,
+  "turns": 3,
+  "tool_calls": 2,
+  "tool_errors": 0
+ },
+ "wall_secs": 18.1,
+ "timeout": false
+}

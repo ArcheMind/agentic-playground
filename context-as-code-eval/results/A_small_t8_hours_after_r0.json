@@ -1,0 +1,25 @@
+{
+ "trial_id": "A_small_t8_hours_after_r0",
+ "cond": "A",
+ "scale": "small",
+ "task": "t8_hours_after",
+ "rep": 0,
+ "question": "Which project (give its name) has the highest total estimate_hours among tasks created strictly after 2025-12-04?",
+ "gold": "Project Vertex",
+ "answer_type": "str",
+ "final_text": "The project with the highest total estimate_hours among tasks created strictly after 2025-12-04 is Project Vertex (P01), with a total of 92 hours.\n\nANSWER: Project Vertex",
+ "answer": "Project Vertex",
+ "correct": true,
+ "usage": {
+  "input": 20096,
+  "output": 1878,
+  "cacheRead": 9984,
+  "reasoning": 1586,
+  "cost": 0.0024246174399999995,
+  "turns": 3,
+  "tool_calls": 2,
+  "tool_errors": 0
+ },
+ "wall_secs": 22.4,
+ "timeout": false
+}

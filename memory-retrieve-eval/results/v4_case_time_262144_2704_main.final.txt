@@ -1,0 +1,2 @@
+决定：采用区域读穿缓存（regional read-through cache）。  
+Memory ID：`mem_000004`

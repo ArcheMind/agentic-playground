@@ -1,0 +1,2 @@
+决定：采用区域性 read-through cache。  
+Memory ID：`mem_000004`

@@ -1,0 +1,2 @@
+采用了 spool-to-encrypted-local-queue fallback。  
+支持的 memory ID：`mem_000001`

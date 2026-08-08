@@ -1,0 +1,2 @@
+Charon-X exporter 应使用 circuit-breaker replay，而不是 Project Charon fallback。  
+Memory ID：`mem_000003`

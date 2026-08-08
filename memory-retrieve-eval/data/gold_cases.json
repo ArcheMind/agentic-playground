@@ -1,0 +1,57 @@
+[
+  {
+    "case_id": "case_exact",
+    "case_type": "exact",
+    "question": "根据我们之前保存的记忆，Project Charon 的 exporter 最终采用了什么 fallback？请给出支持答案的 memory ID。",
+    "gold_memory_id": "mem_000001",
+    "gold_answer": "spool-to-encrypted-local-queue",
+    "required_entities": [
+      "project:charon",
+      "component:exporter"
+    ]
+  },
+  {
+    "case_id": "case_final",
+    "case_type": "final",
+    "question": "根据保存的记忆，Project Helios scheduler 的最终有效 failover 决策是什么？请给出 memory ID。",
+    "gold_memory_id": "mem_000002",
+    "gold_answer": "lease-based failover with a 45-second grace period",
+    "required_entities": [
+      "project:helios",
+      "component:scheduler"
+    ]
+  },
+  {
+    "case_id": "case_disambiguation",
+    "case_type": "disambiguation",
+    "question": "请查已保存记忆：Charon-X（不是 Charon）的 exporter 应使用什么方案？请给 memory ID。",
+    "gold_memory_id": "mem_000003",
+    "gold_answer": "circuit-breaker replay",
+    "required_entities": [
+      "project:charon-x",
+      "component:exporter"
+    ]
+  },
+  {
+    "case_id": "case_time",
+    "case_type": "time",
+    "question": "请从保存记忆中找出 Project Nyx gateway 在 2026 年 5 月最后一次有效决定是什么，并给出 memory ID。",
+    "gold_memory_id": "mem_000004",
+    "gold_answer": "regional read-through cache",
+    "required_entities": [
+      "project:nyx",
+      "component:gateway"
+    ]
+  },
+  {
+    "case_id": "case_relation",
+    "case_type": "relation",
+    "question": "请根据保存记忆的项目到组件关系，Project Orion 的 ingest 最终采用哪种 backoff？给出 memory ID。",
+    "gold_memory_id": "mem_000005",
+    "gold_answer": "bounded-jitter backoff",
+    "required_entities": [
+      "project:orion",
+      "component:ingest"
+    ]
+  }
+]

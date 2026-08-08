@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"019fbfc3-ce62-7112-9c62-f236f490c6f5"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"未找到 Project Helios scheduler 的有效 failover 决策；无对应 memory ID。"}}
+{"type":"turn.completed","usage":{"input_tokens":33811,"cached_input_tokens":8960,"output_tokens":288,"reasoning_output_tokens":263}}

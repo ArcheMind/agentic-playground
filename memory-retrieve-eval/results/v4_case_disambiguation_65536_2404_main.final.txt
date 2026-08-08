@@ -1,0 +1,2 @@
+方案：使用 circuit-breaker replay，不使用 Project Charon fallback。  
+Memory ID：`mem_000003`

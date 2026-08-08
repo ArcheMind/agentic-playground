@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"019fbfc3-614e-7150-a806-b03856fb9b76"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"无法确定；当前可用记忆中没有 Project Charon 的相关记录或 memory ID。"}}
+{"type":"turn.completed","usage":{"input_tokens":97258,"cached_input_tokens":8960,"output_tokens":253,"reasoning_output_tokens":227}}

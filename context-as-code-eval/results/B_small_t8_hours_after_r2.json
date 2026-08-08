@@ -1,0 +1,25 @@
+{
+ "trial_id": "B_small_t8_hours_after_r2",
+ "cond": "B",
+ "scale": "small",
+ "task": "t8_hours_after",
+ "rep": 2,
+ "question": "Which project (give its name) has the highest total estimate_hours among tasks created strictly after 2025-12-04?",
+ "gold": "Project Vertex",
+ "answer_type": "str",
+ "final_text": "Answered: Project Vertex\n\nANSWER: Project Vertex",
+ "answer": "Project Vertex",
+ "correct": true,
+ "usage": {
+  "input": 29019,
+  "output": 1835,
+  "cacheRead": 0,
+  "reasoning": 1467,
+  "cost": 0.0030662282,
+  "turns": 3,
+  "tool_calls": 2,
+  "tool_errors": 0
+ },
+ "wall_secs": 38.1,
+ "timeout": false
+}

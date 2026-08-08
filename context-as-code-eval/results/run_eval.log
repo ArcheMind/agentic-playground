@@ -1,0 +1,145 @@
+144 trials, 4 workers
+[1/144] A_small_t1_filter_count_r0: {"trial_id": "A_small_t1_filter_count_r0", "correct": true, "answer": "1", "wall_secs": 7.4, "timeout": false}
+[2/144] A_small_t2_filter_list_r0: {"trial_id": "A_small_t2_filter_list_r0", "correct": true, "answer": "K0008, K0015", "wall_secs": 8.9, "timeout": false}
+[3/144] A_small_t1_filter_count_r1: {"trial_id": "A_small_t1_filter_count_r1", "correct": true, "answer": "1", "wall_secs": 10.4, "timeout": false}
+[4/144] A_small_t1_filter_count_r2: {"trial_id": "A_small_t1_filter_count_r2", "correct": true, "answer": "1", "wall_secs": 11.5, "timeout": false}
+[5/144] A_small_t2_filter_list_r1: {"trial_id": "A_small_t2_filter_list_r1", "correct": true, "answer": "K0008, K0015", "wall_secs": 6.9, "timeout": false}
+[6/144] A_small_t2_filter_list_r2: {"trial_id": "A_small_t2_filter_list_r2", "correct": true, "answer": "K0008, K0015", "wall_secs": 6.0, "timeout": false}
+[7/144] A_small_t3_argmax_user_r0: {"trial_id": "A_small_t3_argmax_user_r0", "correct": true, "answer": "Ava Usman", "wall_secs": 9.6, "timeout": false}
+[8/144] A_small_t3_argmax_user_r1: {"trial_id": "A_small_t3_argmax_user_r1", "correct": true, "answer": "Ava Usman", "wall_secs": 11.2, "timeout": false}
+[9/144] A_small_t4_sum_team_hours_r0: {"trial_id": "A_small_t4_sum_team_hours_r0", "correct": true, "answer": "122", "wall_secs": 11.2, "timeout": false}
+[10/144] A_small_t3_argmax_user_r2: {"trial_id": "A_small_t3_argmax_user_r2", "correct": true, "answer": "Ava Usman", "wall_secs": 12.7, "timeout": false}
+[11/144] A_small_t4_sum_team_hours_r1: {"trial_id": "A_small_t4_sum_team_hours_r1", "correct": true, "answer": "122", "wall_secs": 18.0, "timeout": false}
+[12/144] A_small_t5_lead_email_r1: {"trial_id": "A_small_t5_lead_email_r1", "correct": true, "answer": "mona.xu@corp.io", "wall_secs": 12.0, "timeout": false}
+[13/144] A_small_t4_sum_team_hours_r2: {"trial_id": "A_small_t4_sum_team_hours_r2", "correct": true, "answer": "122", "wall_secs": 17.5, "timeout": false}
+[14/144] A_small_t5_lead_email_r0: {"trial_id": "A_small_t5_lead_email_r0", "correct": true, "answer": "mona.xu@corp.io", "wall_secs": 21.9, "timeout": false}
+[15/144] A_small_t5_lead_email_r2: {"trial_id": "A_small_t5_lead_email_r2", "correct": true, "answer": "mona.xu@corp.io", "wall_secs": 14.4, "timeout": false}
+[16/144] A_small_t6_commenters_r0: {"trial_id": "A_small_t6_commenters_r0", "correct": true, "answer": "3", "wall_secs": 21.6, "timeout": false}
+[17/144] A_small_t6_commenters_r2: {"trial_id": "A_small_t6_commenters_r2", "correct": true, "answer": "3", "wall_secs": 13.8, "timeout": false}
+[18/144] A_small_t6_commenters_r1: {"trial_id": "A_small_t6_commenters_r1", "correct": true, "answer": "3", "wall_secs": 25.3, "timeout": false}
+[19/144] A_small_t7_blocked_team_r0: {"trial_id": "A_small_t7_blocked_team_r0", "correct": true, "answer": "Team Ridge", "wall_secs": 13.5, "timeout": false}
+[20/144] A_small_t7_blocked_team_r1: {"trial_id": "A_small_t7_blocked_team_r1", "correct": true, "answer": "Team Ridge", "wall_secs": 18.1, "timeout": false}
+[21/144] A_small_t7_blocked_team_r2: {"trial_id": "A_small_t7_blocked_team_r2", "correct": true, "answer": "Team Ridge", "wall_secs": 18.5, "timeout": false}
+[22/144] A_small_t8_hours_after_r0: {"trial_id": "A_small_t8_hours_after_r0", "correct": true, "answer": "Project Vertex", "wall_secs": 22.4, "timeout": false}
+[23/144] A_large_t1_filter_count_r0: {"trial_id": "A_large_t1_filter_count_r0", "correct": true, "answer": "10", "wall_secs": 9.7, "timeout": false}
+[24/144] A_small_t8_hours_after_r2: {"trial_id": "A_small_t8_hours_after_r2", "correct": true, "answer": "Project Vertex", "wall_secs": 13.7, "timeout": false}
+[25/144] A_large_t1_filter_count_r1: {"trial_id": "A_large_t1_filter_count_r1", "correct": true, "answer": "10", "wall_secs": 8.9, "timeout": false}
+[26/144] A_large_t1_filter_count_r2: {"trial_id": "A_large_t1_filter_count_r2", "correct": true, "answer": "10", "wall_secs": 10.9, "timeout": false}
+[27/144] A_small_t8_hours_after_r1: {"trial_id": "A_small_t8_hours_after_r1", "correct": true, "answer": "Project Vertex", "wall_secs": 36.2, "timeout": false}
+[28/144] A_large_t3_argmax_user_r0: {"trial_id": "A_large_t3_argmax_user_r0", "correct": true, "answer": "Yuri Fox", "wall_secs": 5.5, "timeout": false}
+[29/144] A_large_t2_filter_list_r0: {"trial_id": "A_large_t2_filter_list_r0", "correct": true, "answer": "K0078, K0707, K0730, K0872, K0953, K1033, K1169", "wall_secs": 18.4, "timeout": false}
+[30/144] A_large_t2_filter_list_r2: {"trial_id": "A_large_t2_filter_list_r2", "correct": true, "answer": "K0078, K0707, K0730, K0872, K0953, K1033, K1169", "wall_secs": 15.2, "timeout": false}
+[31/144] A_large_t2_filter_list_r1: {"trial_id": "A_large_t2_filter_list_r1", "correct": true, "answer": "K0078, K0707, K0730, K0872, K0953, K1033, K1169", "wall_secs": 19.6, "timeout": false}
+[32/144] A_large_t3_argmax_user_r1: {"trial_id": "A_large_t3_argmax_user_r1", "correct": true, "answer": "Yuri Fox", "wall_secs": 10.8, "timeout": false}
+[33/144] A_large_t3_argmax_user_r2: {"trial_id": "A_large_t3_argmax_user_r2", "correct": true, "answer": "Yuri Fox", "wall_secs": 21.6, "timeout": false}
+[34/144] A_large_t4_sum_team_hours_r2: {"trial_id": "A_large_t4_sum_team_hours_r2", "correct": true, "answer": "374", "wall_secs": 16.9, "timeout": false}
+[35/144] A_large_t4_sum_team_hours_r1: {"trial_id": "A_large_t4_sum_team_hours_r1", "correct": true, "answer": "374", "wall_secs": 32.0, "timeout": false}
+[36/144] A_large_t5_lead_email_r0: {"trial_id": "A_large_t5_lead_email_r0", "correct": true, "answer": "mona.hale@corp.io", "wall_secs": 21.7, "timeout": false}
+[37/144] A_large_t4_sum_team_hours_r0: {"trial_id": "A_large_t4_sum_team_hours_r0", "correct": true, "answer": "374", "wall_secs": 40.9, "timeout": false}
+[38/144] A_large_t5_lead_email_r2: {"trial_id": "A_large_t5_lead_email_r2", "correct": true, "answer": "mona.hale@corp.io", "wall_secs": 14.6, "timeout": false}
+[39/144] A_large_t5_lead_email_r1: {"trial_id": "A_large_t5_lead_email_r1", "correct": true, "answer": "mona.hale@corp.io", "wall_secs": 30.2, "timeout": false}
+[40/144] A_large_t7_blocked_team_r0: {"trial_id": "A_large_t7_blocked_team_r0", "correct": true, "answer": "Team Ember", "wall_secs": 11.0, "timeout": false}
+[41/144] A_large_t6_commenters_r1: {"trial_id": "A_large_t6_commenters_r1", "correct": true, "answer": "27", "wall_secs": 21.5, "timeout": false}
+[42/144] A_large_t6_commenters_r0: {"trial_id": "A_large_t6_commenters_r0", "correct": true, "answer": "27", "wall_secs": 28.8, "timeout": false}
+[43/144] A_large_t6_commenters_r2: {"trial_id": "A_large_t6_commenters_r2", "correct": true, "answer": "27", "wall_secs": 21.6, "timeout": false}
+[44/144] A_large_t7_blocked_team_r1: {"trial_id": "A_large_t7_blocked_team_r1", "correct": true, "answer": "Team Ember", "wall_secs": 13.0, "timeout": false}
+[45/144] A_large_t7_blocked_team_r2: {"trial_id": "A_large_t7_blocked_team_r2", "correct": true, "answer": "Team Ember", "wall_secs": 14.5, "timeout": false}
+[46/144] A_large_t8_hours_after_r0: {"trial_id": "A_large_t8_hours_after_r0", "correct": true, "answer": "Project Moraine", "wall_secs": 13.0, "timeout": false}
+[47/144] A_large_t8_hours_after_r1: {"trial_id": "A_large_t8_hours_after_r1", "correct": true, "answer": "Project Moraine", "wall_secs": 15.5, "timeout": false}
+[48/144] B_small_t1_filter_count_r1: {"trial_id": "B_small_t1_filter_count_r1", "correct": true, "answer": "1", "wall_secs": 7.9, "timeout": false}
+[49/144] B_small_t1_filter_count_r0: {"trial_id": "B_small_t1_filter_count_r0", "correct": true, "answer": "1", "wall_secs": 13.7, "timeout": false}
+[50/144] A_large_t8_hours_after_r2: {"trial_id": "A_large_t8_hours_after_r2", "correct": true, "answer": "Project Moraine", "wall_secs": 17.6, "timeout": false}
+[51/144] B_small_t1_filter_count_r2: {"trial_id": "B_small_t1_filter_count_r2", "correct": true, "answer": "1", "wall_secs": 10.7, "timeout": false}
+[52/144] B_small_t2_filter_list_r1: {"trial_id": "B_small_t2_filter_list_r1", "correct": true, "answer": "K0008, K0015", "wall_secs": 9.0, "timeout": false}
+[53/144] B_small_t2_filter_list_r0: {"trial_id": "B_small_t2_filter_list_r0", "correct": true, "answer": "K0008, K0015", "wall_secs": 15.1, "timeout": false}
+[54/144] B_small_t2_filter_list_r2: {"trial_id": "B_small_t2_filter_list_r2", "correct": true, "answer": "K0008, K0015", "wall_secs": 12.5, "timeout": false}
+[55/144] B_small_t3_argmax_user_r0: {"trial_id": "B_small_t3_argmax_user_r0", "correct": true, "answer": "Ava Usman", "wall_secs": 10.1, "timeout": false}
+[56/144] B_small_t3_argmax_user_r1: {"trial_id": "B_small_t3_argmax_user_r1", "correct": true, "answer": "Ava Usman", "wall_secs": 10.3, "timeout": false}
+[57/144] B_small_t3_argmax_user_r2: {"trial_id": "B_small_t3_argmax_user_r2", "correct": true, "answer": "Ava Usman", "wall_secs": 16.4, "timeout": false}
+[58/144] B_small_t4_sum_team_hours_r0: {"trial_id": "B_small_t4_sum_team_hours_r0", "correct": true, "answer": "122", "wall_secs": 19.4, "timeout": false}
+[59/144] B_small_t4_sum_team_hours_r2: {"trial_id": "B_small_t4_sum_team_hours_r2", "correct": true, "answer": "122", "wall_secs": 13.2, "timeout": false}
+[60/144] B_small_t4_sum_team_hours_r1: {"trial_id": "B_small_t4_sum_team_hours_r1", "correct": true, "answer": "122", "wall_secs": 21.3, "timeout": false}
+[61/144] B_small_t5_lead_email_r0: {"trial_id": "B_small_t5_lead_email_r0", "correct": true, "answer": "mona.xu@corp.io", "wall_secs": 13.2, "timeout": false}
+[62/144] B_small_t5_lead_email_r1: {"trial_id": "B_small_t5_lead_email_r1", "correct": true, "answer": "mona.xu@corp.io", "wall_secs": 14.3, "timeout": false}
+[63/144] B_small_t5_lead_email_r2: {"trial_id": "B_small_t5_lead_email_r2", "correct": true, "answer": "mona.xu@corp.io", "wall_secs": 14.5, "timeout": false}
+[64/144] B_small_t6_commenters_r1: {"trial_id": "B_small_t6_commenters_r1", "correct": true, "answer": "3", "wall_secs": 16.3, "timeout": false}
+[65/144] B_small_t7_blocked_team_r0: {"trial_id": "B_small_t7_blocked_team_r0", "correct": true, "answer": "Team Ridge", "wall_secs": 15.0, "timeout": false}
+[66/144] B_small_t6_commenters_r0: {"trial_id": "B_small_t6_commenters_r0", "correct": true, "answer": "3", "wall_secs": 29.1, "timeout": false}
+[67/144] B_small_t6_commenters_r2: {"trial_id": "B_small_t6_commenters_r2", "correct": true, "answer": "3", "wall_secs": 18.6, "timeout": false}
+[68/144] B_small_t7_blocked_team_r1: {"trial_id": "B_small_t7_blocked_team_r1", "correct": true, "answer": "Team Ridge", "wall_secs": 19.5, "timeout": false}
+[69/144] B_small_t8_hours_after_r0: {"trial_id": "B_small_t8_hours_after_r0", "correct": true, "answer": "Project Vertex", "wall_secs": 13.4, "timeout": false}
+[70/144] B_small_t7_blocked_team_r2: {"trial_id": "B_small_t7_blocked_team_r2", "correct": true, "answer": "Team Ridge", "wall_secs": 16.2, "timeout": false}
+[71/144] B_small_t8_hours_after_r1: {"trial_id": "B_small_t8_hours_after_r1", "correct": true, "answer": "Project Vertex", "wall_secs": 17.2, "timeout": false}
+[72/144] B_large_t1_filter_count_r1: {"trial_id": "B_large_t1_filter_count_r1", "correct": true, "answer": "10", "wall_secs": 10.5, "timeout": false}
+[73/144] B_large_t1_filter_count_r0: {"trial_id": "B_large_t1_filter_count_r0", "correct": true, "answer": "10", "wall_secs": 14.1, "timeout": false}
+[74/144] B_large_t1_filter_count_r2: {"trial_id": "B_large_t1_filter_count_r2", "correct": true, "answer": "10", "wall_secs": 11.7, "timeout": false}
+[75/144] B_large_t2_filter_list_r1: {"trial_id": "B_large_t2_filter_list_r1", "correct": true, "answer": "K0078, K0707, K0730, K0872, K0953, K1033, K1169", "wall_secs": 10.0, "timeout": false}
+[76/144] B_large_t2_filter_list_r0: {"trial_id": "B_large_t2_filter_list_r0", "correct": true, "answer": "K0078,K0707,K0730,K0872,K0953,K1033,K1169", "wall_secs": 16.5, "timeout": false}
+[77/144] B_large_t2_filter_list_r2: {"trial_id": "B_large_t2_filter_list_r2", "correct": true, "answer": "K0078, K0707, K0730, K0872, K0953, K1033, K1169", "wall_secs": 13.8, "timeout": false}
+[78/144] B_large_t3_argmax_user_r0: {"trial_id": "B_large_t3_argmax_user_r0", "correct": true, "answer": "Yuri Fox", "wall_secs": 9.5, "timeout": false}
+[79/144] B_large_t3_argmax_user_r2: {"trial_id": "B_large_t3_argmax_user_r2", "correct": true, "answer": "Yuri Fox", "wall_secs": 5.6, "timeout": false}
+[80/144] B_large_t3_argmax_user_r1: {"trial_id": "B_large_t3_argmax_user_r1", "correct": true, "answer": "Yuri Fox", "wall_secs": 9.8, "timeout": false}
+[81/144] B_small_t8_hours_after_r2: {"trial_id": "B_small_t8_hours_after_r2", "correct": true, "answer": "Project Vertex", "wall_secs": 38.1, "timeout": false}
+[82/144] B_large_t4_sum_team_hours_r0: {"trial_id": "B_large_t4_sum_team_hours_r0", "correct": true, "answer": "374", "wall_secs": 9.6, "timeout": false}
+[83/144] B_large_t4_sum_team_hours_r1: {"trial_id": "B_large_t4_sum_team_hours_r1", "correct": true, "answer": "374", "wall_secs": 10.7, "timeout": false}
+[84/144] B_large_t4_sum_team_hours_r2: {"trial_id": "B_large_t4_sum_team_hours_r2", "correct": true, "answer": "374", "wall_secs": 20.3, "timeout": false}
+[85/144] B_large_t5_lead_email_r0: {"trial_id": "B_large_t5_lead_email_r0", "correct": true, "answer": "mona.hale@corp.io", "wall_secs": 24.2, "timeout": false}
+[86/144] B_large_t5_lead_email_r1: {"trial_id": "B_large_t5_lead_email_r1", "correct": true, "answer": "mona.hale@corp.io", "wall_secs": 19.0, "timeout": false}
+[87/144] B_large_t5_lead_email_r2: {"trial_id": "B_large_t5_lead_email_r2", "correct": true, "answer": "mona.hale@corp.io", "wall_secs": 17.8, "timeout": false}
+[88/144] B_large_t6_commenters_r0: {"trial_id": "B_large_t6_commenters_r0", "correct": true, "answer": "27", "wall_secs": 19.9, "timeout": false}
+[89/144] B_large_t6_commenters_r1: {"trial_id": "B_large_t6_commenters_r1", "correct": true, "answer": "27", "wall_secs": 17.9, "timeout": false}
+[90/144] B_large_t7_blocked_team_r0: {"trial_id": "B_large_t7_blocked_team_r0", "correct": true, "answer": "Team Ember", "wall_secs": 19.4, "timeout": false}
+[91/144] B_large_t6_commenters_r2: {"trial_id": "B_large_t6_commenters_r2", "correct": true, "answer": "27", "wall_secs": 22.6, "timeout": false}
+[92/144] B_large_t7_blocked_team_r2: {"trial_id": "B_large_t7_blocked_team_r2", "correct": true, "answer": "Team Ember", "wall_secs": 13.3, "timeout": false}
+[93/144] B_large_t7_blocked_team_r1: {"trial_id": "B_large_t7_blocked_team_r1", "correct": true, "answer": "Team Ember", "wall_secs": 17.1, "timeout": false}
+[94/144] B_large_t8_hours_after_r0: {"trial_id": "B_large_t8_hours_after_r0", "correct": true, "answer": "Project Moraine", "wall_secs": 11.0, "timeout": false}
+[95/144] C_small_t1_filter_count_r0: {"trial_id": "C_small_t1_filter_count_r0", "correct": false, "answer": null, "wall_secs": 1.0, "timeout": false}
+[96/144] C_small_t1_filter_count_r2: {"trial_id": "C_small_t1_filter_count_r2", "correct": false, "answer": null, "wall_secs": 0.9, "timeout": false}
+[97/144] C_small_t2_filter_list_r0: {"trial_id": "C_small_t2_filter_list_r0", "correct": true, "answer": "K0008, K0015", "wall_secs": 1.5, "timeout": false}
+[98/144] B_large_t8_hours_after_r1: {"trial_id": "B_large_t8_hours_after_r1", "correct": true, "answer": "Project Moraine", "wall_secs": 13.7, "timeout": false}
+[99/144] C_small_t1_filter_count_r1: {"trial_id": "C_small_t1_filter_count_r1", "correct": true, "answer": "1", "wall_secs": 4.2, "timeout": false}
+[100/144] C_small_t2_filter_list_r1: {"trial_id": "C_small_t2_filter_list_r1", "correct": true, "answer": "K0008, K0015", "wall_secs": 1.2, "timeout": false}
+[101/144] C_small_t3_argmax_user_r0: {"trial_id": "C_small_t3_argmax_user_r0", "correct": true, "answer": "Ava Usman", "wall_secs": 2.8, "timeout": false}
+[102/144] B_large_t8_hours_after_r2: {"trial_id": "B_large_t8_hours_after_r2", "correct": true, "answer": "Project Moraine", "wall_secs": 10.7, "timeout": false}
+[103/144] C_small_t3_argmax_user_r1: {"trial_id": "C_small_t3_argmax_user_r1", "correct": true, "answer": "Ava Usman", "wall_secs": 4.4, "timeout": false}
+[104/144] C_small_t3_argmax_user_r2: {"trial_id": "C_small_t3_argmax_user_r2", "correct": true, "answer": "Ava Usman", "wall_secs": 2.2, "timeout": false}
+[105/144] C_small_t2_filter_list_r2: {"trial_id": "C_small_t2_filter_list_r2", "correct": true, "answer": "K0008, K0015", "wall_secs": 7.8, "timeout": false}
+[106/144] C_small_t4_sum_team_hours_r1: {"trial_id": "C_small_t4_sum_team_hours_r1", "correct": true, "answer": "122", "wall_secs": 2.9, "timeout": false}
+[107/144] C_small_t4_sum_team_hours_r0: {"trial_id": "C_small_t4_sum_team_hours_r0", "correct": true, "answer": "122", "wall_secs": 3.6, "timeout": false}
+[108/144] C_small_t5_lead_email_r0: {"trial_id": "C_small_t5_lead_email_r0", "correct": true, "answer": "mona.xu@corp.io", "wall_secs": 2.4, "timeout": false}
+[109/144] C_small_t5_lead_email_r2: {"trial_id": "C_small_t5_lead_email_r2", "correct": true, "answer": "mona.xu@corp.io", "wall_secs": 1.8, "timeout": false}
+[110/144] C_small_t6_commenters_r0: {"trial_id": "C_small_t6_commenters_r0", "correct": false, "answer": null, "wall_secs": 0.7, "timeout": false}
+[111/144] C_small_t5_lead_email_r1: {"trial_id": "C_small_t5_lead_email_r1", "correct": true, "answer": "mona.xu@corp.io", "wall_secs": 3.2, "timeout": false}
+[112/144] C_small_t4_sum_team_hours_r2: {"trial_id": "C_small_t4_sum_team_hours_r2", "correct": true, "answer": "122", "wall_secs": 7.1, "timeout": false}
+[113/144] C_small_t6_commenters_r1: {"trial_id": "C_small_t6_commenters_r1", "correct": true, "answer": "3", "wall_secs": 2.2, "timeout": false}
+[114/144] C_small_t6_commenters_r2: {"trial_id": "C_small_t6_commenters_r2", "correct": true, "answer": "3", "wall_secs": 3.5, "timeout": false}
+[115/144] C_small_t8_hours_after_r0: {"trial_id": "C_small_t8_hours_after_r0", "correct": false, "answer": null, "wall_secs": 0.5, "timeout": false}
+[116/144] C_small_t7_blocked_team_r1: {"trial_id": "C_small_t7_blocked_team_r1", "correct": true, "answer": "Team Ridge", "wall_secs": 2.5, "timeout": false}
+[117/144] C_small_t7_blocked_team_r2: {"trial_id": "C_small_t7_blocked_team_r2", "correct": true, "answer": "Team Ridge", "wall_secs": 3.5, "timeout": false}
+[118/144] C_small_t7_blocked_team_r0: {"trial_id": "C_small_t7_blocked_team_r0", "correct": true, "answer": "Team Ridge", "wall_secs": 6.0, "timeout": false}
+[119/144] C_small_t8_hours_after_r2: {"trial_id": "C_small_t8_hours_after_r2", "correct": true, "answer": "Project Vertex", "wall_secs": 2.3, "timeout": false}
+[120/144] C_large_t1_filter_count_r0: {"trial_id": "C_large_t1_filter_count_r0", "correct": true, "answer": "10", "wall_secs": 2.8, "timeout": false}
+[121/144] C_large_t1_filter_count_r2: {"trial_id": "C_large_t1_filter_count_r2", "correct": true, "answer": "10", "wall_secs": 1.8, "timeout": false}
+[122/144] C_small_t8_hours_after_r1: {"trial_id": "C_small_t8_hours_after_r1", "correct": true, "answer": "Project Vertex", "wall_secs": 6.0, "timeout": false}
+[123/144] C_large_t2_filter_list_r0: {"trial_id": "C_large_t2_filter_list_r0", "correct": true, "answer": "K0078, K0707, K0730, K0872, K0953, K1033, K1169", "wall_secs": 2.2, "timeout": false}
+[124/144] C_large_t2_filter_list_r1: {"trial_id": "C_large_t2_filter_list_r1", "correct": true, "answer": "K0078,K0707,K0730,K0872,K0953,K1033,K1169", "wall_secs": 5.0, "timeout": false}
+[125/144] C_large_t3_argmax_user_r0: {"trial_id": "C_large_t3_argmax_user_r0", "correct": true, "answer": "Yuri Fox", "wall_secs": 3.8, "timeout": false}
+[126/144] C_large_t1_filter_count_r1: {"trial_id": "C_large_t1_filter_count_r1", "correct": true, "answer": "10", "wall_secs": 7.7, "timeout": false}
+[127/144] C_large_t2_filter_list_r2: {"trial_id": "C_large_t2_filter_list_r2", "correct": true, "answer": "K0078,K0707,K0730,K0872,K0953,K1033,K1169", "wall_secs": 4.8, "timeout": false}
+[128/144] C_large_t3_argmax_user_r2: {"trial_id": "C_large_t3_argmax_user_r2", "correct": true, "answer": "Yuri Fox", "wall_secs": 3.0, "timeout": false}
+[129/144] C_large_t3_argmax_user_r1: {"trial_id": "C_large_t3_argmax_user_r1", "correct": true, "answer": "Yuri Fox", "wall_secs": 4.5, "timeout": false}
+[130/144] C_large_t4_sum_team_hours_r1: {"trial_id": "C_large_t4_sum_team_hours_r1", "correct": true, "answer": "374", "wall_secs": 3.4, "timeout": false}
+[131/144] C_large_t4_sum_team_hours_r0: {"trial_id": "C_large_t4_sum_team_hours_r0", "correct": true, "answer": "374", "wall_secs": 5.3, "timeout": false}
+[132/144] C_large_t4_sum_team_hours_r2: {"trial_id": "C_large_t4_sum_team_hours_r2", "correct": true, "answer": "374", "wall_secs": 2.6, "timeout": false}
+[133/144] C_large_t5_lead_email_r0: {"trial_id": "C_large_t5_lead_email_r0", "correct": true, "answer": "mona.hale@corp.io", "wall_secs": 2.8, "timeout": false}
+[134/144] C_large_t5_lead_email_r2: {"trial_id": "C_large_t5_lead_email_r2", "correct": true, "answer": "mona.hale@corp.io", "wall_secs": 2.0, "timeout": false}
+[135/144] C_large_t6_commenters_r0: {"trial_id": "C_large_t6_commenters_r0", "correct": true, "answer": "27", "wall_secs": 4.8, "timeout": false}
+[136/144] C_large_t6_commenters_r2: {"trial_id": "C_large_t6_commenters_r2", "correct": true, "answer": "27", "wall_secs": 4.5, "timeout": false}
+[137/144] C_large_t6_commenters_r1: {"trial_id": "C_large_t6_commenters_r1", "correct": true, "answer": "27", "wall_secs": 5.3, "timeout": false}
+[138/144] C_large_t5_lead_email_r1: {"trial_id": "C_large_t5_lead_email_r1", "correct": true, "answer": "mona.hale@corp.io", "wall_secs": 9.1, "timeout": false}
+[139/144] C_large_t7_blocked_team_r0: {"trial_id": "C_large_t7_blocked_team_r0", "correct": true, "answer": "Team Ember", "wall_secs": 4.1, "timeout": false}
+[140/144] C_large_t7_blocked_team_r1: {"trial_id": "C_large_t7_blocked_team_r1", "correct": true, "answer": "Team Ember", "wall_secs": 4.4, "timeout": false}
+[141/144] C_large_t7_blocked_team_r2: {"trial_id": "C_large_t7_blocked_team_r2", "correct": true, "answer": "Team Ember", "wall_secs": 9.3, "timeout": false}
+[142/144] C_large_t8_hours_after_r1: {"trial_id": "C_large_t8_hours_after_r1", "correct": true, "answer": "Project Moraine", "wall_secs": 8.1, "timeout": false}
+[143/144] C_large_t8_hours_after_r0: {"trial_id": "C_large_t8_hours_after_r0", "correct": true, "answer": "Project Moraine", "wall_secs": 14.6, "timeout": false}
+[144/144] C_large_t8_hours_after_r2: {"trial_id": "C_large_t8_hours_after_r2", "correct": true, "answer": "Project Moraine", "wall_secs": 15.9, "timeout": false}
