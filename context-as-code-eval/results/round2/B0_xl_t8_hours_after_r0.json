@@ -1,0 +1,25 @@
+{
+ "trial_id": "B0_xl_t8_hours_after_r0",
+ "cond": "B0",
+ "scale": "xl",
+ "task": "t8_hours_after",
+ "rep": 0,
+ "question": "Which project (give its name) has the highest total estimate_hours among tasks created strictly after 2025-11-29?",
+ "gold": "Project Rill",
+ "answer_type": "str",
+ "final_text": "ANSWER: Project Rill",
+ "answer": "Project Rill",
+ "correct": true,
+ "usage": {
+  "input": 4367,
+  "output": 480,
+  "cacheRead": 1536,
+  "reasoning": 245,
+  "cost": 0.00052848796,
+  "turns": 3,
+  "tool_calls": 2,
+  "tool_errors": 0
+ },
+ "wall_secs": 20.0,
+ "timeout": false
+}

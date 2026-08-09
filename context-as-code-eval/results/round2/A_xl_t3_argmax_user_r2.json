@@ -1,0 +1,25 @@
+{
+ "trial_id": "A_xl_t3_argmax_user_r2",
+ "cond": "A",
+ "scale": "xl",
+ "task": "t3_argmax_user",
+ "rep": 2,
+ "question": "Which user (give their full name) is assigned the most tasks that are not 'done'?",
+ "gold": "Gina Brooks",
+ "answer_type": "str",
+ "final_text": "ANSWER: Gina Brooks",
+ "answer": "Gina Brooks",
+ "correct": true,
+ "usage": {
+  "input": 2397,
+  "output": 460,
+  "cacheRead": 3072,
+  "reasoning": 133,
+  "cost": 0.00036876532,
+  "turns": 3,
+  "tool_calls": 2,
+  "tool_errors": 0
+ },
+ "wall_secs": 15.0,
+ "timeout": false
+}

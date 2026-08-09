@@ -9,9 +9,9 @@ from statistics import mean, median
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def load():
+def load(subdir=""):
     recs = []
-    for path in sorted(glob.glob(os.path.join(ROOT, "results", "*_r[0-9].json"))):
+    for path in sorted(glob.glob(os.path.join(ROOT, "results", subdir, "*_r[0-9].json"))):
         with open(path) as f:
             recs.append(json.load(f))
     return recs
@@ -54,11 +54,17 @@ def task_matrix(recs):
 
 
 def main():
-    recs = load()
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--round", type=int, default=1)
+    args = ap.parse_args()
+    subdir = "" if args.round == 1 else f"round{args.round}"
+    recs = load(subdir)
     stats = group_stats(recs)
     tasks = task_matrix(recs)
     summary = {"trials": len(recs), "groups": stats, "per_task": tasks}
-    with open(os.path.join(ROOT, "results", "summary.json"), "w") as f:
+    out_dir = os.path.join(ROOT, "results", subdir)
+    with open(os.path.join(out_dir, "summary.json"), "w") as f:
         json.dump(summary, f, indent=1)
 
     cols = ["n", "accuracy", "ctx_tokens_mean", "ctx_tokens_median", "out_tokens_mean",
@@ -76,7 +82,7 @@ def main():
     for t, cols_ in tasks.items():
         lines.append(f"| {t} | " + " | ".join(cols_.get(k, "-") for k in group_keys) + " |")
     report = "\n".join(lines) + "\n"
-    with open(os.path.join(ROOT, "results", "report.md"), "w") as f:
+    with open(os.path.join(out_dir, "report.md"), "w") as f:
         f.write(report)
     print(report)
 

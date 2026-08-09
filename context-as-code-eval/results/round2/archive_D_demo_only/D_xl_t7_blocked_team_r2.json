@@ -1,0 +1,25 @@
+{
+ "trial_id": "D_xl_t7_blocked_team_r2",
+ "cond": "D",
+ "scale": "xl",
+ "task": "t7_blocked_team",
+ "rep": 2,
+ "question": "Which team (give its name) has the most 'blocked' tasks assigned to its members?",
+ "gold": "Team Mesa",
+ "answer_type": "str",
+ "final_text": "ANSWER: Team Mesa",
+ "answer": "Team Mesa",
+ "correct": true,
+ "usage": {
+  "input": 313,
+  "output": 372,
+  "cacheRead": 1536,
+  "reasoning": 0,
+  "cost": 9.358412e-05,
+  "turns": 2,
+  "tool_calls": 1,
+  "tool_errors": 0
+ },
+ "wall_secs": 5.6,
+ "timeout": false
+}

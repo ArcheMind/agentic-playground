@@ -1,0 +1,34 @@
+{
+ "trial_id": "B_xl_t2_filter_list_r2",
+ "cond": "B",
+ "scale": "xl",
+ "task": "t2_filter_list",
+ "rep": 2,
+ "question": "List the IDs of all not-'done' tasks in Project Updraft tagged 'urgent'.",
+ "gold": [
+  "K0206",
+  "K0589",
+  "K1317",
+  "K1675",
+  "K1843",
+  "K4236",
+  "K4362",
+  "K4746"
+ ],
+ "answer_type": "idset",
+ "final_text": "\n\nANSWER: K0206, K0589, K1317, K1675, K1843, K4236, K4362, K4746",
+ "answer": "K0206, K0589, K1317, K1675, K1843, K4236, K4362, K4746",
+ "correct": true,
+ "usage": {
+  "input": 4294,
+  "output": 338,
+  "cacheRead": 3072,
+  "reasoning": 139,
+  "cost": 0.00052381672,
+  "turns": 4,
+  "tool_calls": 3,
+  "tool_errors": 0
+ },
+ "wall_secs": 13.1,
+ "timeout": false
+}

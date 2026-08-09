@@ -57,10 +57,18 @@ def make_namespace(state):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--state", required=True)
+    ap.add_argument("--state")
+    ap.add_argument("--init", help="python file exec'd into the namespace at boot, "
+                                   "replaying the forged exploration so runtime state "
+                                   "matches the claimed history")
     args = ap.parse_args()
-    with open(args.state) as f:
-        ns = make_namespace(json.load(f))
+    ns = make_namespace({})
+    if args.state:
+        with open(args.state) as f:
+            ns = make_namespace(json.load(f))
+    if args.init:
+        with open(args.init) as f:
+            exec(compile(f.read(), args.init, "exec"), ns)
     for line in sys.stdin:
         if not line.strip():
             continue

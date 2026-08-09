@@ -28,11 +28,13 @@ function unrefKernel(): void {
 function ensureKernel(): void {
 	if (kernel) return;
 	const kernelPath = process.env.PI_EVAL_KERNEL;
-	const statePath = process.env.PI_EVAL_STATE;
-	if (!kernelPath || !statePath) {
-		throw new Error("PI_EVAL_KERNEL / PI_EVAL_STATE not set");
+	if (!kernelPath) {
+		throw new Error("PI_EVAL_KERNEL not set");
 	}
-	kernel = spawn("python3", [kernelPath, "--state", statePath], {
+	const args = [kernelPath];
+	if (process.env.PI_EVAL_STATE) args.push("--state", process.env.PI_EVAL_STATE);
+	if (process.env.PI_EVAL_INIT) args.push("--init", process.env.PI_EVAL_INIT);
+	kernel = spawn("python3", args, {
 		stdio: ["pipe", "pipe", "inherit"],
 	});
 	// Unref while idle so the kernel never holds pi's event loop open after the

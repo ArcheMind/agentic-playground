@@ -1,2 +1,4 @@
 context-as-code-eval/workdirs/
 .DS_Store
+context-as-code-eval/.venv/
+__pycache__/

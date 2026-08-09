@@ -1,0 +1,25 @@
+{
+ "trial_id": "A_xl_t5_lead_email_r0",
+ "cond": "A",
+ "scale": "xl",
+ "task": "t5_lead_email",
+ "rep": 0,
+ "question": "What is the email address of the lead of the team that owns Project Nadir?",
+ "gold": "olga.xu@corp.io",
+ "answer_type": "str",
+ "final_text": "ANSWER: olga.xu@corp.io",
+ "answer": "olga.xu@corp.io",
+ "correct": true,
+ "usage": {
+  "input": 4151,
+  "output": 425,
+  "cacheRead": 3072,
+  "reasoning": 137,
+  "cost": 0.00052672452,
+  "turns": 4,
+  "tool_calls": 3,
+  "tool_errors": 0
+ },
+ "wall_secs": 15.7,
+ "timeout": false
+}

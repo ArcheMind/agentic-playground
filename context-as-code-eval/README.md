@@ -44,6 +44,28 @@ python3 eval/summarize.py                        # 生成 results/summary.json +
 - `ext/eval-tool.ts` pi 扩展:`eval` 工具桥接 kernel(空闲时 unref,防止挂住 pi 退出)
 - `eval/run_trial.py` 单 trial;`eval/run_eval.py` 矩阵;`eval/score.py` 判分;`eval/summarize.py` 汇总
 
+## Round 2(offload)
+
+xl 数据集(3.5MB JSONL)全部落盘,上下文只给行数 + 每文件 tail;新增 B0 对照(round-1 提示词,无变量示范)。B 优化版:伪造探索示范 `load()` + 集合变量绑定,提示词要求合并步骤、按名引用、不重复字面量。
+
+```bash
+python3 eval/run_eval.py --conds A,B,B0,C --scales xl --reps 3 --workers 4
+python3 eval/summarize.py --round 2
+```
+
+结果见 `results/round2/ANALYSIS.md`:B0≈A 复现;优化后 B 相对 A ctx −30%、output −41%、轮数 −1;C 仍是效率上界。
+
+### 条件 D:IPython 原生 agent
+
+无工具调用协议:assistant 消息 = 裸代码单元,回复 = 单元输出,后端是 Docker(挂载 workdir、断网)里的真 IPython(`src/ikernel.py`,`docker/Dockerfile` → `ctx-ipy:latest`)。`--sandbox bare` 用宿主 `.venv` 裸跑。
+
+```bash
+docker build -t ctx-ipy:latest docker/
+python3 eval/run_eval.py --conds D --scales xl --reps 3 --workers 4
+```
+
+定稿配置(消融 v2):完整规则说教 + "# 注释思考"通道。ctx 比 B 再省 57%、正确率 100%,保留多轮能力。提示词消融(v1–v4,含"纯示范"负结果)见 `results/round2/ANALYSIS.md`,归档数据在 `results/round2/archive_D_*`。
+
 ## 已知边界
 
 - pi 对 A/B 注入自身的工具说明与消息封装,无法完全剥离;C 无此开销,故 C 与 A/B 的差值同时包含"agent loop 开销"与"harness 开销"。

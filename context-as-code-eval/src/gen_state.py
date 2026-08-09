@@ -8,6 +8,7 @@ from datetime import datetime, timedelta
 SCALES = {
     "small": dict(teams=3, users=10, projects=6, tasks=40, events=60),
     "large": dict(teams=20, users=150, projects=45, tasks=1200, events=3000),
+    "xl": dict(teams=30, users=300, projects=80, tasks=5000, events=20000),
 }
 
 FIRST = ["Ava", "Ben", "Cara", "Dan", "Elle", "Finn", "Gina", "Hugo", "Iris", "Jack",
@@ -41,6 +42,14 @@ NOUNS = ["login flow", "billing job", "search index", "export API", "dashboard",
 EPOCH = datetime(2025, 1, 1)
 
 
+def _pool(words, n, suffix=2):
+    out = list(words)
+    while len(out) < n:
+        out += [f"{w} {suffix}" for w in words]
+        suffix += 1
+    return out
+
+
 def _date(rng, lo_days, hi_days):
     return (EPOCH + timedelta(days=rng.randint(lo_days, hi_days),
                               minutes=rng.randint(0, 1439))).isoformat(timespec="minutes")
@@ -54,7 +63,7 @@ def generate(scale, seed):
     rng.shuffle(names)
 
     teams = [{"id": f"T{i+1:02d}", "name": f"Team {w}", "focus": rng.choice(FOCUS), "lead_id": None}
-             for i, w in enumerate(rng.sample(TEAM_WORDS, cfg["teams"]))]
+             for i, w in enumerate(rng.sample(_pool(TEAM_WORDS, cfg["teams"]), cfg["teams"]))]
 
     users = []
     for i in range(cfg["users"]):
@@ -73,7 +82,7 @@ def generate(scale, seed):
         t["lead_id"] = rng.choice(members)["id"]
 
     projects = []
-    for i, w in enumerate(rng.sample(PROJECT_WORDS, cfg["projects"])):
+    for i, w in enumerate(rng.sample(_pool(PROJECT_WORDS, cfg["projects"]), cfg["projects"])):
         projects.append({
             "id": f"P{i+1:02d}",
             "name": f"Project {w}",
@@ -112,6 +121,15 @@ def generate(scale, seed):
     events.sort(key=lambda e: e["ts"])
 
     return {"teams": teams, "users": users, "projects": projects, "tasks": tasks, "events": events}
+
+
+def write_jsonl(state, outdir):
+    import os
+    os.makedirs(outdir, exist_ok=True)
+    for coll in ["teams", "users", "projects", "tasks", "events"]:
+        with open(f"{outdir}/{coll}.jsonl", "w") as f:
+            for rec in state[coll]:
+                f.write(json.dumps(rec) + "\n")
 
 
 if __name__ == "__main__":

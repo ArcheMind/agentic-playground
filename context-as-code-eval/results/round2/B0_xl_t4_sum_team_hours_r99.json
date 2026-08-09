@@ -1,0 +1,25 @@
+{
+ "trial_id": "B0_xl_t4_sum_team_hours_r99",
+ "cond": "B0",
+ "scale": "xl",
+ "task": "t4_sum_team_hours",
+ "rep": 99,
+ "question": "What is the total estimate_hours of tasks with status 'in_progress' in projects owned by Team Mesa 2?",
+ "gold": 1410,
+ "answer_type": "number",
+ "final_text": "ANSWER: 1410",
+ "answer": "1410",
+ "correct": true,
+ "usage": {
+  "input": 3242,
+  "output": 527,
+  "cacheRead": 7424,
+  "reasoning": 122,
+  "cost": 0.00054223904,
+  "turns": 5,
+  "tool_calls": 4,
+  "tool_errors": 0
+ },
+ "wall_secs": 16.2,
+ "timeout": false
+}

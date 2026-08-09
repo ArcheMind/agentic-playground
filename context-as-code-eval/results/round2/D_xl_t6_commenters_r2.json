@@ -1,0 +1,25 @@
+{
+ "trial_id": "D_xl_t6_commenters_r2",
+ "cond": "D",
+ "scale": "xl",
+ "task": "t6_commenters",
+ "rep": 2,
+ "question": "How many distinct users have commented (events with action 'commented') on tasks belonging to Project Updraft?",
+ "gold": 57,
+ "answer_type": "number",
+ "final_text": "ANSWER: 57",
+ "answer": "57",
+ "correct": true,
+ "usage": {
+  "input": 247,
+  "output": 142,
+  "cacheRead": 1792,
+  "reasoning": 0,
+  "cost": 8.0046e-05,
+  "turns": 2,
+  "tool_calls": 1,
+  "tool_errors": 0
+ },
+ "wall_secs": 3.3,
+ "timeout": false
+}

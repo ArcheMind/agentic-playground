@@ -20,10 +20,12 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 
-from gen_state import generate
+from gen_state import generate, write_jsonl
 from tasks import build_tasks
 from render import (SYS_A, SYS_B, SYS_C, run_exploration, render_a_prompt,
                     render_c_user, write_a_workdir)
+from render2 import (SYS_A2, SYS_B2, SYS_B0, SYS_C2, EXPLORE_OPT, EXPLORE_PLAIN,
+                     run_exploration2, init_code, render_a2_prompt)
 from forge_session import write_forged
 from kernel import make_namespace, run_block
 from score import extract_answer, is_correct
@@ -157,10 +159,99 @@ def run_c(state, scale, question, workdir):
     return agg, out, time.time() - t0, False
 
 
+def run_a2(state, question, workdir):
+    write_jsonl(state, os.path.join(workdir, "data"))
+    prompt = render_a2_prompt(workdir, question)
+    with open(os.path.join(workdir, "prompt.txt"), "w") as f:
+        f.write(prompt)
+    cmd = PI_BASE + ["--no-extensions", "--no-session", "--tools", "read,bash",
+                     "--system-prompt", SYS_A2]
+    return run_pi(cmd, workdir, dict(os.environ), workdir, prompt)
+
+
+def run_b2(state, question, workdir, variant):
+    write_jsonl(state, os.path.join(workdir, "data"))
+    codes = EXPLORE_OPT if variant == "opt" else EXPLORE_PLAIN
+    pairs = run_exploration2(workdir, codes)
+    init_path = os.path.join(workdir, "init.py")
+    with open(init_path, "w") as f:
+        f.write(init_code(codes))
+    session_path = os.path.join(workdir, "session.jsonl")
+    write_forged(pairs, workdir, os.path.basename(workdir), session_path)
+    sys_prompt = SYS_B2 if variant == "opt" else SYS_B0
+    cmd = PI_BASE + ["-ne", "-e", os.path.join(ROOT, "ext", "eval-tool.ts"),
+                     "--no-builtin-tools", "--session", session_path,
+                     "--system-prompt", sys_prompt]
+    env = dict(os.environ,
+               PI_EVAL_KERNEL=os.path.join(ROOT, "src", "kernel.py"),
+               PI_EVAL_INIT=init_path)
+    env.pop("PI_EVAL_STATE", None)
+    return run_pi(cmd, workdir, env, workdir, question)
+
+
+def run_c2(state, question, workdir):
+    write_jsonl(state, os.path.join(workdir, "data"))
+    pairs = run_exploration2(workdir, EXPLORE_OPT)
+    body = {"model": MODEL,
+            "messages": [{"role": "system", "content": SYS_C2},
+                         {"role": "user", "content": render_c_user(pairs, question)}]}
+    with open(os.path.join(workdir, "c_request.json"), "w") as f:
+        json.dump(body, f, indent=1)
+    req = urllib.request.Request(
+        "https://openrouter.ai/api/v1/chat/completions",
+        data=json.dumps(body).encode(),
+        headers={"Authorization": f"Bearer {os.environ['OPENAI_API_KEY']}",
+                 "Content-Type": "application/json"})
+    t0 = time.time()
+    raw = None
+    for attempt in range(3):
+        try:
+            raw = urllib.request.urlopen(req, timeout=PI_TIMEOUT).read().decode()
+            break
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or attempt == 2:
+                raise
+            time.sleep(5)
+    with open(os.path.join(workdir, "c_response.json"), "w") as f:
+        f.write(raw)
+    resp = json.loads(raw)
+    text = resp["choices"][0]["message"]["content"]
+    u = resp["usage"]
+    cached = u.get("prompt_tokens_details", {}).get("cached_tokens", 0)
+    agg = {"input": u["prompt_tokens"] - cached, "output": u["completion_tokens"],
+           "cacheRead": cached, "reasoning": 0, "cost": u.get("cost", 0.0),
+           "turns": 1, "tool_calls": 0, "tool_errors": 0}
+    m = CODE_BLOCK_RE.search(text)
+    if not m:
+        agg["no_code"] = 1
+        return agg, None, time.time() - t0, False
+    prev = os.getcwd()
+    os.chdir(workdir)
+    try:
+        ns = {"__name__": "__main__"}
+        exec(compile(init_code(EXPLORE_OPT), "<init>", "exec"), ns)
+        ok, out = run_block(m.group(1), ns)
+    finally:
+        os.chdir(prev)
+    with open(os.path.join(workdir, "c_exec.txt"), "w") as f:
+        f.write(f"ok={ok}\n{out}")
+    if not ok:
+        agg["tool_errors"] = 1
+        return agg, None, time.time() - t0, False
+    return agg, out, time.time() - t0, False
+
+
+def run_d2(state, question, workdir, sandbox):
+    from d_agent import run_d
+    write_jsonl(state, os.path.join(workdir, "data"))
+    return run_d(question, workdir, sandbox)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--cond", required=True, choices=["A", "B", "C"])
-    ap.add_argument("--scale", required=True, choices=["small", "large"])
+    ap.add_argument("--cond", required=True, choices=["A", "B", "B0", "C", "D"])
+    ap.add_argument("--scale", required=True, choices=["small", "large", "xl"])
+    ap.add_argument("--sandbox", default="docker", choices=["docker", "bare"])
     ap.add_argument("--task", required=True)
     ap.add_argument("--rep", type=int, default=0)
     args = ap.parse_args()
@@ -172,8 +263,18 @@ def main():
     state = generate(args.scale, STATE_SEED)
     task = next(t for t in build_tasks(state) if t["id"] == args.task)
 
-    runner = {"A": run_a, "B": run_b, "C": run_c}[args.cond]
-    agg, final_text, wall, timeout = runner(state, args.scale, task["question"], workdir)
+    if args.scale == "xl":
+        runner = {"A": lambda s, q, w: run_a2(s, q, w),
+                  "B": lambda s, q, w: run_b2(s, q, w, "opt"),
+                  "B0": lambda s, q, w: run_b2(s, q, w, "plain"),
+                  "C": lambda s, q, w: run_c2(s, q, w),
+                  "D": lambda s, q, w: run_d2(s, q, w, args.sandbox)}[args.cond]
+        agg, final_text, wall, timeout = runner(state, task["question"], workdir)
+        results_dir = os.path.join(ROOT, "results", "round2")
+    else:
+        runner = {"A": run_a, "B": run_b, "C": run_c}[args.cond]
+        agg, final_text, wall, timeout = runner(state, args.scale, task["question"], workdir)
+        results_dir = os.path.join(ROOT, "results")
 
     answer = extract_answer(final_text)
     record = {
@@ -185,7 +286,8 @@ def main():
         "correct": is_correct(answer, task["gold"], task["answer_type"]),
         "usage": agg, "wall_secs": round(wall, 1), "timeout": timeout,
     }
-    out_path = os.path.join(ROOT, "results", f"{trial_id}.json")
+    os.makedirs(results_dir, exist_ok=True)
+    out_path = os.path.join(results_dir, f"{trial_id}.json")
     with open(out_path, "w") as f:
         json.dump(record, f, indent=1)
     print(json.dumps({k: record[k] for k in

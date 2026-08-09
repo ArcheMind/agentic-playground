@@ -1,0 +1,25 @@
+{
+ "trial_id": "D_xl_t1_filter_count_r2",
+ "cond": "D",
+ "scale": "xl",
+ "task": "t1_filter_count",
+ "rep": 2,
+ "question": "How many tasks in Project Updraft have status 'done'?",
+ "gold": 16,
+ "answer_type": "number",
+ "final_text": null,
+ "answer": null,
+ "correct": false,
+ "usage": {
+  "input": 3665,
+  "output": 750,
+  "cacheRead": 8960,
+  "reasoning": 0,
+  "cost": 0.0005584183,
+  "turns": 12,
+  "tool_calls": 12,
+  "tool_errors": 3
+ },
+ "wall_secs": 48.2,
+ "timeout": false
+}

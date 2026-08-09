@@ -17,7 +17,8 @@ def _norm_str(s):
 
 
 def _norm_idset(s):
-    return {p.strip().strip("'\"`").casefold() for p in re.split(r"[,\s]+", s) if p.strip()}
+    return {p.strip().strip("'\"`[]()").casefold()
+            for p in re.split(r"[,\s]+", s) if p.strip().strip("'\"`[]()")}
 
 
 def is_correct(answer, gold, answer_type):

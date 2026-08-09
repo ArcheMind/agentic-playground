@@ -17,7 +17,8 @@ from tasks import build_tasks
 
 def run_one(cond, scale, task, rep):
     trial_id = f"{cond}_{scale}_{task}_r{rep}"
-    out = os.path.join(ROOT, "results", f"{trial_id}.json")
+    sub = "results/round2" if scale == "xl" else "results"
+    out = os.path.join(ROOT, sub, f"{trial_id}.json")
     if os.path.exists(out):
         return trial_id, "cached"
     cmd = [sys.executable, os.path.join(ROOT, "eval", "run_trial.py"),
