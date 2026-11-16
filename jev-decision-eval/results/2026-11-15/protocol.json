@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "registered_at": "2026-11-16T04:39:56.427Z",
+  "run_id": "jev-decision-20261115-v1",
+  "dataset_sha256": "8ac08f5d46020a1c9212bd71bc20c4933115df790b3112a4e55548b56fe76f22",
+  "runner_sha256": "3dc55462a614c23094e99b0b7a1682a051d0909c5e2d9526b92b1352a2f50d99",
+  "generator_sha256": "410a0b5cd8ef1dc78eab2aa616092eda1c47c93b9c9aa79d4bb7d08ef5377b7e",
+  "prefix_sha256": "e7d5778261b3d45f3436663b064bd387db1884f52840e6fb2e34028cac6feded",
+  "case_count": 96,
+  "classes": [
+    "P0",
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "blocks": 3,
+  "requests_per_case": 1,
+  "concurrency": 1,
+  "models": {
+    "jev": "jev-1.14.0",
+    "luna": "gpt-5.6-luna",
+    "flash": "deepseek-flash"
+  },
+  "luna_channel": "subscription",
+  "primary_metrics": [
+    "end-to-end completion latency ms: mean median p90 p95",
+    "strict valid decision accuracy with Wilson 95% CI",
+    "actual cache hit/miss/output/reasoning tokens",
+    "public-list-price cost from observed tokens"
+  ],
+  "statistical_protocol": "Wilson 95% intervals for accuracy; nearest-rank p90/p95; paired provider latency differences and ratios bootstrapped 10000 times over case IDs within each 32-case block, seed 20261115. Bootstrap is conditional on this one run and does not capture day/region/channel variation. Report each block separately. No provider exclusion based on accuracy, latency, or hit rates.",
+  "cache_protocol": "Unique namespace at prefix start; unique observation nonce at sample start. Jev two warmups. Cache providers at least 3 warmups, until 2 consecutive requests >=85% input cache hit or 12 requests. Include every formal request in primary results regardless of cache hit; report verified warm subset separately.",
+  "warm_cache_threshold": 0.85,
+  "failed_requests": "No retries; failures count as wrong and appear separately. Unknown-cost failures remain unknown.",
+  "order": "Six Latin/permuted model orders repeated; each case goes to all three before moving on; three blocks of 32 cases with eight cases of each label per block.",
+  "no_tuning": "Dataset and protocol fixed before first full-prefix request. Warmup predictions do not change prompts, rules, or labels.",
+  "billing_caveat": "Amounts are usage-counter calculations at public API list prices, not invoices. Codex subscription channel is separate and carries zero claim of per-request API charge. OpenAI cache-write surcharge, if applicable, cannot be independently identified without a billing export.",
+  "transport_caveat": "Primary wall time includes each provider native HTTP completion path. Luna subscription necessarily SSE; Jev and Flash nonstreaming. No TTFT/TTFB cross-provider comparison. No CLI/agent overhead.",
+  "inference_caveat": "Synthetic policy-following dataset only; accuracy does not establish real-world quality. API provider, route, geography, tokenizer, and model-version differences remain confounders.",
+  "pricing_sources": {
+    "jev": "https://docs.typesafe.ai/models.md",
+    "luna": "https://developers.openai.com/api/docs/models/gpt-5.6-luna",
+    "flash": "https://api-docs.deepseek.com/quick_start/pricing"
+  },
+  "pricing_retrieved": "2026-11-15",
+  "flash_rate_regime": "off-peak; experiment scheduled on Sunday UTC; verify each request timestamp"
+}

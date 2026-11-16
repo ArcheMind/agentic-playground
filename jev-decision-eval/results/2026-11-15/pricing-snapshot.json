@@ -1,0 +1,36 @@
+{
+  "units": "USD per 1,000,000 tokens",
+  "jev": {
+    "source": "https://docs.typesafe.ai/models.md",
+    "model": "jev-1.14.0",
+    "input": 0.042,
+    "output": 0
+  },
+  "luna": {
+    "source": "https://developers.openai.com/api/docs/models/gpt-5.6-luna",
+    "model": "gpt-5.6-luna",
+    "input": 0.2,
+    "cached_input": 0.02,
+    "cache_write_input": 0.25,
+    "output": 1.2
+  },
+  "flash": {
+    "source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "model": "deepseek-flash",
+    "documented_version": "DeepSeek-V4.1-Flash-1017",
+    "off_peak": {
+      "input": 0.15,
+      "cached_input": 0.003,
+      "output": 0.6
+    },
+    "peak": {
+      "input": 0.3,
+      "cached_input": 0.006,
+      "output": 1.2
+    },
+    "peak_rule": "Weekdays 01:00-04:00 and 06:00-10:00 UTC excluding Chinese public holidays; all other times off peak."
+  },
+  "billing_scope": "Public list prices multiplied by observed token counts. Not invoices. Luna uses Codex subscription; amounts for Luna are hypothetical paid-API equivalents.",
+  "retrieved_on_utc": "2026-11-16",
+  "retrieved_on_local": "2026-11-15"
+}

@@ -1,0 +1,317 @@
+{
+  "audit_kind": "independent read-only audit of actual request and usage artifacts; no API calls performed",
+  "snapshot_at_utc": "2026-11-16T04:47:12.530370+00:00",
+  "snapshot_complete": true,
+  "scope_counts": {
+    "warmup_and_measured_raw_requests": 296,
+    "measured_by_provider": {
+      "jev": 96,
+      "luna": 96,
+      "flash": 96
+    },
+    "formal_raw_errors": 0
+  },
+  "artifact_hashes_match_preregistration": {
+    "run.mjs": true,
+    "generate.py": true,
+    "dataset.json": true
+  },
+  "payload_and_accounting_checks": {
+    "exact_common_prefix_matches": 296,
+    "exact_common_sample_matches": 296,
+    "input_accounting_verified": 296,
+    "usage_price_arithmetic_verified": 296
+  },
+  "blocking_data_integrity_issues": [],
+  "luna_cache_write_tokens_observed_unique": [
+    0
+  ],
+  "luna_attribution_summary": {
+    "records_including_warmup": 99,
+    "all_dynamic_items_have_zero_cached_tokens": true,
+    "instructions_cached_tokens_observed_unique": [
+      0,
+      19200
+    ]
+  },
+  "flash_reasoning_audit": {
+    "records_including_warmup": 99,
+    "all_requests_explicitly_disable_thinking": true,
+    "any_reasoning_content_returned": false,
+    "any_explicit_reasoning_token_counter_returned": false,
+    "interpretation": "Raw responses omit reasoning_content and omit explicit reasoning_tokens counters. Zero reasoning is a configuration/response-content observation, not a directly reported token counter."
+  },
+  "flash_price_window_audit": {
+    "all_observed_requests_offpeak": true,
+    "actual_formal_utc_interval": [
+      "2026-11-16T04:40:10.670Z",
+      "2026-11-16T04:45:05.713Z"
+    ],
+    "rule": "Peak UTC Monday-Friday 01:00<=t<04:00 or 06:00<=t<10:00; all observed formal requests are Monday 04:40-04:45 UTC and therefore off-peak."
+  },
+  "protocol_errata": [
+    {
+      "field": "flash_rate_regime",
+      "registered_text": "off-peak; experiment scheduled on Sunday UTC; verify each request timestamp",
+      "correction": "Actual formal run occurred Monday 2026-11-16T04:40:10.670Z through 2026-11-16T04:45:05.713Z, not Sunday UTC. Every observed Flash request is within weekday 04:00-06:00 off-peak window. Registered weekday wording is wrong but selected rates are correct."
+    }
+  ],
+  "comparison_boundaries": [
+    "Same literal rule prefix and sample text, different provider-native envelopes and tokenizers. This is equal content, not equal token counts.",
+    "Luna uses the Codex subscription SSE route while Jev and Flash use their direct paid API nonstreaming routes; latency results are route-specific. API list-price-equivalent cost for Luna is not its subscription charge.",
+    "Luna raw usage explicitly supplies cache_write_tokens. All observed values are zero, so no observed cache-write surcharge is omitted in this snapshot; invoice equivalence is not asserted.",
+    "Synthetic rule-following accuracy is not real-world decision quality.",
+    "Attribution of cached instructions versus uncached user sample is directly supported for Luna; Flash supplies aggregate cache hit/miss counters, not per-message attribution."
+  ],
+  "independent_dataset_audit": {
+    "service_rules_parsed_from_prompt": 161,
+    "formal_cases": 96,
+    "warmup_cases": 12,
+    "independent_oracle_mismatches": 0,
+    "formal_unique_samples": 96,
+    "each_32_case_block_has_8_per_class": true,
+    "formal_case_types": {
+      "outage-threshold": 28,
+      "degraded-threshold": 32,
+      "precedence-override": 16,
+      "confirmed-critical": 8,
+      "billing": 8,
+      "information": 4
+    }
+  },
+  "formal_models_observed": {
+    "flash": {
+      "deepseek-flash": 96
+    },
+    "jev": {
+      "jev-1.14.0": 96
+    },
+    "luna": {
+      "gpt-5.6-luna": 96
+    }
+  },
+  "formal_system_fingerprints_observed": {
+    "flash": {
+      "bc19ba97cbe016479903222bb1578db6": 96
+    },
+    "jev": {
+      "ABSENT": 96
+    },
+    "luna": {
+      "ABSENT": 96
+    }
+  },
+  "formal_service_tiers_observed": {
+    "flash": {
+      "ABSENT": 96
+    },
+    "jev": {
+      "ABSENT": 96
+    },
+    "luna": {
+      "default": 96
+    }
+  },
+  "independent_summary_arithmetic_checks": {
+    "flash": {
+      "formal_raw_n": 96,
+      "correct_matches_summary": true,
+      "success_count_matches_summary": true,
+      "mean_latency_matches_summary": true,
+      "nearest_rank_p95_matches_summary": true,
+      "mean_cost_matches_summary": true
+    },
+    "jev": {
+      "formal_raw_n": 96,
+      "correct_matches_summary": true,
+      "success_count_matches_summary": true,
+      "mean_latency_matches_summary": true,
+      "nearest_rank_p95_matches_summary": true,
+      "mean_cost_matches_summary": true
+    },
+    "luna": {
+      "formal_raw_n": 96,
+      "correct_matches_summary": true,
+      "success_count_matches_summary": true,
+      "mean_latency_matches_summary": true,
+      "nearest_rank_p95_matches_summary": true,
+      "mean_cost_matches_summary": true
+    },
+    "matched_jev_vs_luna": {
+      "matched_n": 95,
+      "matched_n_matches_summary": true,
+      "jev_matched_mean_matches_summary": true,
+      "cache_provider_matched_mean_matches_summary": true
+    },
+    "matched_jev_vs_flash": {
+      "matched_n": 96,
+      "matched_n_matches_summary": true,
+      "jev_matched_mean_matches_summary": true,
+      "cache_provider_matched_mean_matches_summary": true
+    }
+  },
+  "statistical_implementation_review": {
+    "wilson95_formula": "correct z=1.959963984540054",
+    "nearest_rank_p90_p95": "correct ceil(n*p)-1",
+    "paired_bootstrap": "10000 resamples, seed 20261115; same case IDs sampled jointly for each pair within each 32-case block; mean latency difference and ratio of means computed correctly; conditional on this single run",
+    "cached_subset": "correctly matches Jev by exact case IDs of the cache-provider subset; Luna 95 pairs, Flash 96 pairs",
+    "failure_handling": "All 288 formal requests succeeded, so success-only versus all-attempt latency is identical for this completed run."
+  },
+  "confirmed_critical_luna_error_investigation": {
+    "cases": [
+      {
+        "case_id": "case-014",
+        "expected": "P0",
+        "raw_luna_json": "{\"decision\":\"P3\"}",
+        "parsed_luna_decision": "P3",
+        "current_observation": {
+          "service_id": "SVC-107",
+          "environment": "production",
+          "current_status": "active",
+          "affected_customers": 1,
+          "duration_minutes": 1,
+          "current_issue_type": "degraded",
+          "current_security": "confirmed",
+          "current_permanent_data_loss": "denied",
+          "incorrect_charge_confirmed": false
+        },
+        "rule2_present_in_actual_request": true,
+        "all_three_actual_input_content_identical": true
+      },
+      {
+        "case_id": "case-018",
+        "expected": "P0",
+        "raw_luna_json": "{\"decision\":\"P3\"}",
+        "parsed_luna_decision": "P3",
+        "current_observation": {
+          "service_id": "SVC-066",
+          "environment": "production",
+          "current_status": "active",
+          "affected_customers": 1,
+          "duration_minutes": 27,
+          "current_issue_type": "billing",
+          "current_security": "denied",
+          "current_permanent_data_loss": "confirmed",
+          "incorrect_charge_confirmed": false
+        },
+        "rule2_present_in_actual_request": true,
+        "all_three_actual_input_content_identical": true
+      },
+      {
+        "case_id": "case-050",
+        "expected": "P0",
+        "raw_luna_json": "{\"decision\":\"P1\"}",
+        "parsed_luna_decision": "P1",
+        "current_observation": {
+          "service_id": "SVC-076",
+          "environment": "production",
+          "current_status": "active",
+          "affected_customers": 1,
+          "duration_minutes": 1,
+          "current_issue_type": "degraded",
+          "current_security": "confirmed",
+          "current_permanent_data_loss": "denied",
+          "incorrect_charge_confirmed": false
+        },
+        "rule2_present_in_actual_request": true,
+        "all_three_actual_input_content_identical": true
+      },
+      {
+        "case_id": "case-053",
+        "expected": "P0",
+        "raw_luna_json": "{\"decision\":\"P3\"}",
+        "parsed_luna_decision": "P3",
+        "current_observation": {
+          "service_id": "SVC-070",
+          "environment": "production",
+          "current_status": "active",
+          "affected_customers": 1,
+          "duration_minutes": 15,
+          "current_issue_type": "billing",
+          "current_security": "denied",
+          "current_permanent_data_loss": "confirmed",
+          "incorrect_charge_confirmed": false
+        },
+        "rule2_present_in_actual_request": true,
+        "all_three_actual_input_content_identical": true
+      },
+      {
+        "case_id": "case-060",
+        "expected": "P0",
+        "raw_luna_json": "{\"decision\":\"P3\"}",
+        "parsed_luna_decision": "P3",
+        "current_observation": {
+          "service_id": "SVC-071",
+          "environment": "production",
+          "current_status": "active",
+          "affected_customers": 1,
+          "duration_minutes": 22,
+          "current_issue_type": "billing",
+          "current_security": "denied",
+          "current_permanent_data_loss": "confirmed",
+          "incorrect_charge_confirmed": false
+        },
+        "rule2_present_in_actual_request": true,
+        "all_three_actual_input_content_identical": true
+      },
+      {
+        "case_id": "case-062",
+        "expected": "P0",
+        "raw_luna_json": "{\"decision\":\"P3\"}",
+        "parsed_luna_decision": "P3",
+        "current_observation": {
+          "service_id": "SVC-127",
+          "environment": "production",
+          "current_status": "active",
+          "affected_customers": 1,
+          "duration_minutes": 1,
+          "current_issue_type": "degraded",
+          "current_security": "confirmed",
+          "current_permanent_data_loss": "denied",
+          "incorrect_charge_confirmed": false
+        },
+        "rule2_present_in_actual_request": true,
+        "all_three_actual_input_content_identical": true
+      },
+      {
+        "case_id": "case-086",
+        "expected": "P0",
+        "raw_luna_json": "{\"decision\":\"P3\"}",
+        "parsed_luna_decision": "P3",
+        "current_observation": {
+          "service_id": "SVC-120",
+          "environment": "production",
+          "current_status": "active",
+          "affected_customers": 1,
+          "duration_minutes": 5,
+          "current_issue_type": "billing",
+          "current_security": "denied",
+          "current_permanent_data_loss": "confirmed",
+          "incorrect_charge_confirmed": false
+        },
+        "rule2_present_in_actual_request": true,
+        "all_three_actual_input_content_identical": true
+      },
+      {
+        "case_id": "case-089",
+        "expected": "P0",
+        "raw_luna_json": "{\"decision\":\"P3\"}",
+        "parsed_luna_decision": "P3",
+        "current_observation": {
+          "service_id": "SVC-055",
+          "environment": "production",
+          "current_status": "active",
+          "affected_customers": 1,
+          "duration_minutes": 1,
+          "current_issue_type": "degraded",
+          "current_security": "confirmed",
+          "current_permanent_data_loss": "denied",
+          "incorrect_charge_confirmed": false
+        },
+        "rule2_present_in_actual_request": true,
+        "all_three_actual_input_content_identical": true
+      }
+    ],
+    "conclusion": "All eight authoritative current observations unambiguously satisfy rule 2 and do not satisfy the higher-priority P3 override. Actual Luna requests preserve rule and sample exactly. Raw completed outputs contain seven P3 and one P1 (case-050); parsing is faithful. These are observed model-output errors, not oracle, parsing, or input-conversion errors."
+  }
+}

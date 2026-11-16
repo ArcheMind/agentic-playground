@@ -1,0 +1,17 @@
+{
+  "seed": 20261115,
+  "run_id": "jev-decision-20261115-v1",
+  "dataset_sha256": "8ac08f5d46020a1c9212bd71bc20c4933115df790b3112a4e55548b56fe76f22",
+  "prefix_sha256": "e7d5778261b3d45f3436663b064bd387db1884f52840e6fb2e34028cac6feded",
+  "prefix_tokens_o200k": 19414,
+  "service_count": 161,
+  "case_count": 96,
+  "class_counts": {
+    "P0": 24,
+    "P1": 24,
+    "P2": 24,
+    "P3": 24
+  },
+  "sample_tokens_min": 686,
+  "sample_tokens_max": 722
+}
